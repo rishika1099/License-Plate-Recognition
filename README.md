@@ -12,11 +12,21 @@ The script covers the enhancement and segmentation stages. Character recognition
 4. Find the large regions (over 3000 or 3500 pixels, depending on input size), such as the plate border and car body.
 5. Subtract those regions, then remove anything smaller than 200 pixels, leaving the characters.
 
+## Example results
+
+| Stage | Plate only | Plate on a car |
+|---|---|---|
+| Input | <img src="images/plate_input.png" width="300" alt="Venezuelan plate reading LK 421 TF"> | <img src="images/car_input.png" width="300" alt="Rear of a silver car with a Tennessee plate"> |
+| Binary image (step 3) | <img src="images/plate_binary.png" width="300" alt="Binary image with the plate characters in white"> | <img src="images/car_binary.png" width="300" alt="Binary image with the plate characters and car body in white"> |
+| Large regions (step 4) | <img src="images/plate_large_regions.png" width="300" alt="Only the plate border remains"> | <img src="images/car_large_regions.png" width="300" alt="Only the car body remains"> |
+
+Subtracting the large regions from the binary image (step 5) leaves the characters. These images come from the original course report, which did not include the final output.
+
 ## Running it
 
 Requires MATLAB with the Image Processing Toolbox.
 
-1. Put a plate photo in this folder and name it `3.jpg`, or change the filename in the `imread` line. No sample image is included.
+1. Change the filename in the `imread` line to one of the samples, such as `"images/plate_input.png"`, or to your own photo. The script looks for `3.jpg` by default.
 2. Run `plate_enhancement`.
 
 Four figures show the binary image, the large regions, the difference, and the final characters.
