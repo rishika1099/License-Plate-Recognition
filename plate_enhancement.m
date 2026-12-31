@@ -16,7 +16,7 @@ imshow(picture)
 if cc>2000
        picture1 = bwareaopen(picture, 3500);
 else
-       picture = bwareaopen(picture, 3000);
+       picture1 = bwareaopen(picture, 3000);
 end
 
 figure,imshow(picture1)
