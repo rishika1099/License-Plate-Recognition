@@ -1,8 +1,8 @@
 clc
 close all;
 clear;
-picture=imread("3.jpg");
-[~,cc]=size(picture);
+picture=imread("images/plate_input.png");
+cc=size(picture,2);
 picture=imresize(picture,[300 500]);
 
 if size(picture,3)==3
