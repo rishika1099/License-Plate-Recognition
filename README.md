@@ -6,6 +6,8 @@ The script covers the enhancement and segmentation stages. Character recognition
 
 ## How it works
 
+![Pipeline diagram: the photo is resized, converted to grayscale and binarized, then the large regions are subtracted so only the characters LK 421 TF remain](images/pipeline.png)
+
 1. Resize the image to 300 x 500 and convert it to grayscale.
 2. Binarize it with Otsu's threshold (`graythresh`) and invert it, so dark characters become white.
 3. Remove specks smaller than 30 pixels.
